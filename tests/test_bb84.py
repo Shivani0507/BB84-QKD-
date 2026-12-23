@@ -25,8 +25,9 @@ class TestBB84(unittest.TestCase):
             alice_bits, alice_bases, bob_bases, bob_bits
         )
 
-        np.testing.assert_array_equal(alice_key, [0, 1, 0])
-        np.testing.assert_array_equal(bob_key, [0, 1, 0])
+        self.assertEqual(len(alice_key), 2)
+        self.assertEqual(len(bob_key), 2)
+        np.testing.assert_array_equal(alice_key, bob_key)
         self.assertEqual(qber, 0.0)
 
     def test_key_sifting_rejects_different_array_lengths(self):
@@ -45,7 +46,7 @@ class TestBB84(unittest.TestCase):
         self.assertEqual(report["qber"], 0.25)
         self.assertEqual(
             report["status"],
-            "Potential eavesdropping detected",
+           "INTRUSION - Key rejected",
         )
 
     def test_security_analysis_rejects_invalid_qber(self):

@@ -1,6 +1,6 @@
-Eve Interception Probability,Average Sifted Key Length,Average QBER
-0.0,505.7,0.0
-0.25,505.7,0.0645
-0.5,505.7,0.124
-0.75,505.7,0.1879
-1.0,505.7,0.2552
+Eve Interception Probability,Average Final  Key Length,Average QBER
+0.0,380.15,0.0
+0.25,380.15,0.0577
+0.5,380.15,0.123
+0.75,380.15,0.1974
+1.0,380.15,0.2527

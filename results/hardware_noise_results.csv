@@ -1,0 +1,4 @@
+Scenario,Eve Interception Probability,Average Final Key Length,Average QBER
+No noise,0.0,380.15,0.0
+2% hardware noise,0.0,380.15,0.019
+2% noise + full Eve,1.0,380.15,0.2757
